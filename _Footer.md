@@ -1,1 +1,2 @@
-# diKTat
+# diKTat WIKI
+
