@@ -1,4 +1,4 @@
-|Rule name|Description|
+|Inspection name|Description|
 | ---- | ---- |
 |PACKAGE_NAME_MISSING|Check: warns if package name is missing in a file. Fix: automatically adds package directive with the name that starts from the domain name (in example - com.huawei) and contains the real directory|
 |PACKAGE_NAME_INCORRECT_CASE|Check: warns if package name is in incorrect (non-lower) case. Fix: automatically update the case in package name|
