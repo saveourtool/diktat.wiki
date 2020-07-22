@@ -1,6 +1,6 @@
 Current exceptions:
 - Arguments list:
-  - 8 spaces in argument list
+  - 8 spaces in argument list (both in declaration and at call site)
   - Arguments in argument list can be aligned if they are on different lines
 - 8 spaces if newline is after an operator
 - 8 spaces if newline is before dot call
