@@ -1,1 +1,1 @@
-1) Concatenation of Strings instead of Kotlin strings
+1) Concatenation of Strings instead of Kotlin strings (added)
