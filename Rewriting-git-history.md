@@ -99,5 +99,24 @@ Idea: remove all commits related to ktlint, create clean history only for diktat
    pwx5333130@LAPTOP-N7OVNE0V:~/Documents/diktat-petertrr-fresh-truncated$ git filter-repo --force --invert-paths --path-regex 'ktlint(?!-ruleset-huawei).*' --path-regex 'gradle.*' --path-regex 'jitpack\.yml' 
  pwx5333130@LAPTOP-N7OVNE0V:~/Documents/diktat-petertrr-fresh-truncated$  git rev-list --all --count                                                                                 
  162             
- 
+```
+
+```bash
+pwx5333130@LAPTOP-N7OVNE0V:~/Documents/diktat-petertrr-fresh-truncated$ cat mailmap
+ <andrewkuleshov7@gmail.com> <kul92@list.ru>                                                                                                                                         
+ petertrr <peter.trifanov@mail.ru>                                                                                                                                                   
+ kentr0w <qbextted0@gmail.com> Denis Kumar <deniskumar@MacBook-Pro-Denis.local>                                                                                                      
+ kentr0w <qbextted0@gmail.com> kentr0w <38314854+kentr0w@users.noreply.github.com>                                                                                                   
+ kentr0w <qbextted0@gmail.com> Denis Kumar <deniskumar@macbook-pro-denis.local>                                                                                                                                                                                                       
+
+ pwx5333130@LAPTOP-N7OVNE0V:~/Documents/diktat-petertrr-fresh-truncated$ git filter-repo --mailmap mailmap 
+
+ pwx5333130@LAPTOP-N7OVNE0V:~/Documents/diktat-petertrr-fresh-truncated$ git shortlog -sne                                                                                               
+ 90  akuleshov7 <andrewkuleshov7@gmail.com>                                                                                                                                          
+ 52  petertrr <peter.trifanov@mail.ru>                                                                                                                                               
+ 18  kentr0w <qbextted0@gmail.com>                                                                                                                                                    
+ 1  Yegor Bugayenko <github@yegor256.com>                                                                                                                                            
+ 1  Yegor Bugayenko <yegor256@gmail.com>
+```
+
 ```
