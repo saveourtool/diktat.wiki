@@ -119,4 +119,14 @@ pwx5333130@LAPTOP-N7OVNE0V:~/Documents/diktat-petertrr-fresh-truncated$ cat mail
  1  Yegor Bugayenko <yegor256@gmail.com>
 ```
 
+To reword and squash commits:
+```bash
+ git rebase --strategy-option=theirs -i <hash of commit>
+ # mark commits for squashing
+ # remove all uncommented lines from commit message editor to be able to put nice message with # signs
+ git commit --amend -m "Text of commit
+ >
+ >### What's done:
+ >* Something"
+ git rebase --continue
 ```
