@@ -15,24 +15,28 @@ Idea: remove all commits related to ktlint, create clean history only for diktat
 
 
 ```bash
-    pwx5333130@LAPTOP-N7OVNE0V:~/Documents/diktat-petertrr-fresh$ cloc *                                                                                                                     
- 216 text files.                                                                                                                                                                     
- 206 unique files.                                                                                                                                                                    
- 17 files ignored.                                                                                                                                                                                                                                                                                                                                                 
- github.com/AlDanial/cloc v 1.82  T=0.32 s (637.1 files/s, 45875.3 lines/s)                                                                                                          
- -------------------------------------------------------------------------------                                                                                                     
- Language                     files          blank        comment           code                                                                                                     
- -------------------------------------------------------------------------------                                                                                                     
- Kotlin                         180           1259           1355           7569                                                                                                     
- Markdown                         7            536              0           1727                                                                                                     
- YAML                             2             14             11            789                                                                                                     
- Maven                            4             19              5            738                                                                                                     
- JSON                             7              0              0            417                                                                                                     
- Java                             1              6              8             49                                                                                                     
- SVG                              1              0              1             43                                                                                                     
- -------------------------------------------------------------------------------                                                                                                     
- SUM:                           202           1834           1380          11332                                                                                                     
- ------------------------------------------------------------------------------- 
+C:\Users\a00543375\Desktop\projects>cloc.exe diKTat
+     555 text files.
+     487 unique files.
+     492 files ignored.
+
+http://cloc.sourceforge.net v 1.64  T=4.36 s (92.4 files/s, 4272.6 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+Kotlin                         192           1351           1395           8370
+XML                             75              0              0           3171
+Javascript                       2            106            461           1091
+YAML                            10             36             13           1000
+Maven                            4             19              5            739
+JSON                             7              0              0            425
+CSS                              2             46              1            209
+HTML                           108              0              0            108
+Java                             1              6              8             49
+Bourne Shell                     2              6              0             19
+-------------------------------------------------------------------------------
+SUM:                           403           1570           1883          15181
+-------------------------------------------------------------------------------
 ```
 
 ```bash  
