@@ -140,6 +140,7 @@ To reword and squash commits:
 ###**Checks**
 First commit: 
 
+```
 Revision: 353fb46093c5ae4dd96c1709148496a3e6b1a44d
 Author: akuleshov7 <kul92@list.ru>
 Date: 4/20/2020 3:35:14 AM
@@ -159,8 +160,10 @@ Added: ktlint-ruleset-huawei/src/main/resources/META-INF/services/com.pinterest.
 Deleted: ktlint-ruleset-standard/src/main/resources/META-INF/services/com.pinterest.ktlint.core.RuleSetProvider
 Modified: ktlint/build.gradle
 Modified: settings.gradle
+```
 
 Last commit
+```
 Revision: 45231eddab4e968db6f19a6ad82ae96f14223385
 Author: kentr0w <qbextted0@gmail.com>
 Date: 7/31/2020 3:51:41 PM
@@ -183,5 +186,5 @@ Added: diktat-rules/src/test/kotlin/org/cqfn/diktat/ruleset/chapter3/SingleLineS
 Added: diktat-rules/src/test/kotlin/org/cqfn/diktat/ruleset/chapter3/SingleLineStatementsRuleWarnTest.kt
 Added: diktat-rules/src/test/resources/test/paragraph3/statement/StatementExpected.kt
 Added: diktat-rules/src/test/resources/test/paragraph3/statement/StatementTest.kt
-
+```
 
