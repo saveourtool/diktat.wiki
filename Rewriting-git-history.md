@@ -134,3 +134,54 @@ To reword and squash commits:
  >* Something"
  git rebase --continue
 ```
+
+
+
+###**Checks**
+First commit: 
+
+Revision: 353fb46093c5ae4dd96c1709148496a3e6b1a44d
+Author: akuleshov7 <kul92@list.ru>
+Date: 4/20/2020 3:35:14 AM
+Message:
+DKT-13: [KTlint] support rule 1.3
+
+# Rule 1.3: package name is in lower case and separated by dots, code developed internally in Huawei should start with com.huawei, and the package name is allowed to have numbers
+----
+Modified: gradle/wrapper/gradle-wrapper.properties
+Added: ktlint-ruleset-huawei/build.gradle
+Added: ktlint-ruleset-huawei/gradle.properties
+Added: ktlint-ruleset-huawei/src/main/kotlin/rri.fixbot.ruleset.huawei/HuaweiRuleSetProvider.kt
+Added: ktlint-ruleset-huawei/src/main/kotlin/rri.fixbot.ruleset.huawei/PackageNaming1_3.kt
+Added: ktlint-ruleset-huawei/src/main/kotlin/rri/fixbot/ruleset/huawei/utils/Keywords.kt
+Added: ktlint-ruleset-huawei/src/main/kotlin/rri/fixbot/ruleset/huawei/utils/StringUtils.kt
+Added: ktlint-ruleset-huawei/src/main/resources/META-INF/services/com.pinterest.ktlint.core.RuleSetProvider
+Deleted: ktlint-ruleset-standard/src/main/resources/META-INF/services/com.pinterest.ktlint.core.RuleSetProvider
+Modified: ktlint/build.gradle
+Modified: settings.gradle
+
+Last commit
+Revision: 45231eddab4e968db6f19a6ad82ae96f14223385
+Author: kentr0w <qbextted0@gmail.com>
+Date: 7/31/2020 3:51:41 PM
+Message:
+Recommendation for 3.4: statement per line (#128)
+
+* Recommendation for 3.4: statement per line
+
+
+
+### What's done:
+
+  Made recommendation for 3.4 rule about number of statement per line
+----
+Modified: diktat-rules/src/main/kotlin/org/cqfn/diktat/ruleset/constants/Warnings.kt
+Added: diktat-rules/src/main/kotlin/org/cqfn/diktat/ruleset/rules/SingleLineStatementsRule.kt
+Modified: diktat-rules/src/main/kotlin/org/cqfn/diktat/ruleset/utils/AstNodeUtils.kt
+Added: diktat-rules/src/main/kotlin/org/cqfn/diktat/ruleset/utils/SequenceUtils.kt
+Added: diktat-rules/src/test/kotlin/org/cqfn/diktat/ruleset/chapter3/SingleLineStatementsRuleFixTest.kt
+Added: diktat-rules/src/test/kotlin/org/cqfn/diktat/ruleset/chapter3/SingleLineStatementsRuleWarnTest.kt
+Added: diktat-rules/src/test/resources/test/paragraph3/statement/StatementExpected.kt
+Added: diktat-rules/src/test/resources/test/paragraph3/statement/StatementTest.kt
+
+
