@@ -11,7 +11,7 @@ Idea: remove all commits related to ktlint, create clean history only for diktat
 * [ ] All developers should perform fresh clone
 
 ### Log:
-1. Checked out f899417baf9df13d39963a2a007f10f96e9ba2a5 
+1. Checked out 45231eddab4e968db6f19a6ad82ae96f14223385 
 
 
 ```bash
