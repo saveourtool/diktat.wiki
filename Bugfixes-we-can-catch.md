@@ -1,3 +1,4 @@
+```
 fun main() {
         var x = 0
         while (x < 10) {
@@ -5,5 +6,6 @@ fun main() {
             x++
         }
 }
+```
 
 infinite loop
