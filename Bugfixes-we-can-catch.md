@@ -1,3 +1,6 @@
+1) Name shadowing can cause following issues. There should be no shadowing.
+
+infinite loop:
 ```
 fun main() {
         var x = 0
@@ -8,4 +11,18 @@ fun main() {
 }
 ```
 
-infinite loop
+bugs in logic:
+```
+class A {
+    val myVariable = "hello"
+    fun foo() {
+        val myVariable = "hi"
+        println(myVariable)
+    }
+}
+```
+
+
+
+
+
