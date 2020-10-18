@@ -25,5 +25,7 @@ class A {
 2. [run blocking](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/run-blocking.html)
 Some people occasionally use runBlocking coroutine in asynchronous code. We need to have a warning for it
 
+3. When designing a base class, you should therefore avoid using open members in the constructors, property initializers, and init blocks.
+
 
 
