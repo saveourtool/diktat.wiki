@@ -5,4 +5,4 @@
 5) data classes - suggest to use them (added)
 6) Chapter 5: need to add rules related to goto: https://kotlinlang.org/docs/reference/returns.html
 7) Do not use !isEmpty - use isNotEmpty instead
-8) try not tu use nested and inner classes in your code - WHY NOT???
+8) try not tu use nested and inner classes in your code - WHY NOT??? At least because of this stuff: https://kotlinlang.org/docs/reference/classes.html#calling-the-superclass-implementation
