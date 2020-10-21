@@ -13,3 +13,7 @@
 10) Avoid if-type Checks
 
 11) use inline classes (https://kotlinlang.org/docs/reference/inline-classes.html)
+
+12) Companion objects and interfaces.
+https://stackoverflow.com/questions/35327443/companion-objects-in-kotlin-interfaces
+Usage in interfaces and implementing interfaces
