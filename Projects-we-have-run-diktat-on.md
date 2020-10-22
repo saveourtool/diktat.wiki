@@ -1,2 +1,2 @@
 * https://github.com/tipsy/profile-summary-for-github (Checks + Fixes -)
-* https://github.com/charleskorn/kaml with diktat **`0.1.2`**, run checks and discovered some issues: #415, #416, but mostly results are sane. In fix mode found #418, opened #417 for enhancements.
+* https://github.com/charleskorn/kaml with diktat **`0.1.2`**, run checks and discovered some issues: [#415](https://github.com/cqfn/diktat/issues/415), [#416](https://github.com/cqfn/diktat/issues/416), but mostly results are sane. In fix mode found [#418](https://github.com/cqfn/diktat/issues/418), opened [#417](https://github.com/cqfn/diktat/issues/417) for enhancements.
