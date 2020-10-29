@@ -17,3 +17,21 @@
 12) Companion objects and interfaces.
 https://stackoverflow.com/questions/35327443/companion-objects-in-kotlin-interfaces
 Usage in interfaces and implementing interfaces
+
+13) Shadowing: Static analysis in Idea does not treat companion object and init blocks as shadowing
+```
+class BB(var a: String) { // parameters[3]
+    init {
+        var a = 0 // properties[1]
+        a = 5
+    }
+
+    companion object {
+        var a = 0 // properties[2]
+    }
+
+    fun foo(a: Int) { // parameters[4]
+        val a = 1 // properties[3]
+    }
+}
+```
