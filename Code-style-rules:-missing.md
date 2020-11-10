@@ -35,3 +35,9 @@ class BB(var a: String) { // parameters[3]
     }
 }
 ```
+
+14) there should be no explicit checks for null: `if (a == null) {}`
+
+15) Check Java Optional used in Kotlin: if Optional is used - then need to have proper construction with Kotlin: like `Optional.orElse(null) ?: {}` or `Optional.orElse(null)?.let {}`
+
+16) there is difference between `.let` and `.also` - static analyzer should check that the proper method is used. For example, if simple "print" is used - then no need for using also - should use let
