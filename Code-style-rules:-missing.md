@@ -39,3 +39,5 @@ class BB(var a: String) { // parameters[3]
 14) Check Java Optional used in Kotlin: if Optional is used - then need to have proper construction with Kotlin: like `Optional.orElse(null) ?: {}` or `Optional.orElse(null)?.let {}`
 
 15) there is difference between `.let` and `.also` - static analyzer should check that the proper method is used. For example, if simple "print" is used - then no need for using also - should use let
+
+16) missing rules about `===`
