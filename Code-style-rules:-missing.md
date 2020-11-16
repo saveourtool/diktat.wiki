@@ -43,3 +43,5 @@ class BB(var a: String) { // parameters[3]
 16) missing rules about `===`
 
 17) missing rules about !(a == 5) - it should be replaced with a != 5
+
+18) Long lambdas should have a parameter name instead of it
