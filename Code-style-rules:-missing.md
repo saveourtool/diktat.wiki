@@ -41,3 +41,5 @@ class BB(var a: String) { // parameters[3]
 15) there is difference between `.let` and `.also` - static analyzer should check that the proper method is used. For example, if simple "print" is used - then no need for using also - should use let
 
 16) missing rules about `===`
+
+17) missing rules about !(a == 5) - it should be replaced with a != 5
