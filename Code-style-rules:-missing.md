@@ -10,7 +10,6 @@
 
 
 9) Avoid if-null Checks
-10) Avoid if-type Checks
 
 11) use inline classes (https://kotlinlang.org/docs/reference/inline-classes.html)
 
