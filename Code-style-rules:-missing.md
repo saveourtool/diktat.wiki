@@ -45,4 +45,4 @@ class BB(var a: String) { // parameters[3]
 
 18) Long lambdas should have a parameter name instead of it
 
-19) (not sure) Avoid using Boolean variable names with negative meaning: `isNotError`
+19) (not sure) Avoid using Boolean variable names with negative meaning: `isNotError`, conflicts with 7. Need to decide
