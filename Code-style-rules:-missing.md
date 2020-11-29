@@ -48,3 +48,5 @@ class BB(var a: String) { // parameters[3]
 19) (not sure) Avoid using Boolean variable names with negative meaning: `isNotError`, conflicts with 7. Need to decide
 
 20)         long x = y = 5 + 5; assignment in assignment
+
+21) simplifivation of logical conditions
