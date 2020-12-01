@@ -1,15 +1,15 @@
-1) Concatenation of Strings instead of Kotlin strings (added)
-2) need to put a space after and before braces { x -> x } (kumar to check)
-3) creating methods for getters and setters in cases where properties would be more appropriate - is a bad style
+1) ~Concatenation of Strings instead of Kotlin strings~ (added)
+2) ~need to put a space after and before braces { x -> x } (kumar to check)~ alreay exists in `WhitespaceRule`
+3) ~creating methods for getters and setters in cases where properties would be more appropriate - is a bad style~ implemented in chapter 6
 4) rules for labeling https://kotlinlang.org/docs/reference/returns.html
-5) data classes - suggest to use them (added)
+5) ~data classes - suggest to use them~ (added)
 6) Chapter 5: need to add rules related to goto: https://kotlinlang.org/docs/reference/returns.html
 7) Do not use !isEmpty - use isNotEmpty instead
 
 8) try not tu use nested and inner classes in your code - WHY NOT??? At least because of this stuff: https://kotlinlang.org/docs/reference/classes.html#calling-the-superclass-implementation
 
 
-9) Avoid if-null Checks
+9) ~Avoid if-null Checks~ implemented as `AVOID_NULL_CHECKS`
 
 11) use inline classes (https://kotlinlang.org/docs/reference/inline-classes.html)
 
@@ -37,7 +37,7 @@ class BB(var a: String) { // parameters[3]
 
 14) Check Java Optional used in Kotlin: if Optional is used - then need to have proper construction with Kotlin: like `Optional.orElse(null) ?: {}` or `Optional.orElse(null)?.let {}`
 
-15) there is difference between `.let` and `.also` - static analyzer should check that the proper method is used. For example, if simple "print" is used - then no need for using also - should use let
+15) there is difference between `.let` and `.also` - static analyzer should check that the proper method is used. For example, if simple "print" is used - then no need for using also - should use let. https://kotlinlang.org/docs/reference/scope-functions.html - can be used as reference for describing the rule.
 
 16) missing rules about `===`
 
@@ -49,4 +49,8 @@ class BB(var a: String) { // parameters[3]
 
 20)         long x = y = 5 + 5; assignment in assignment
 
-21) simplifivation of logical conditions
+21) simplification of logical conditions
+
+22) nested scope functions with receiver (`run`, `with`, `apply`) and `this` resolution - kotlin lets implicitly access outer `this` if there is no name clash, but it reduces readability
+ 
+23) allow `return` from first quarter (preconditions) or last quarter (return values) of function
