@@ -54,3 +54,5 @@ class BB(var a: String) { // parameters[3]
 22) nested scope functions with receiver (`run`, `with`, `apply`) and `this` resolution - kotlin lets implicitly access outer `this` if there is no name clash, but it reduces readability
  
 23) allow `return` from first quarter (preconditions) or last quarter (return values) of function
+
+24) IMPORTANT: check for assignment in if statements!
