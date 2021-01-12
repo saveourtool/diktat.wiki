@@ -15,7 +15,7 @@
 
 12) Companion objects and interfaces.
 https://stackoverflow.com/questions/35327443/companion-objects-in-kotlin-interfaces
-Usage in interfaces and implementing interfaces
+Usage in interfaces and implementing interfaces. (What exactly can be checked here? Should we forbid companion objects in interfaces?)
 
 13) Shadowing: Static analysis in Idea does not treat companion object and init blocks as shadowing
 ```
@@ -37,19 +37,19 @@ class BB(var a: String) { // parameters[3]
 
 14) Check Java Optional used in Kotlin: if Optional is used - then need to have proper construction with Kotlin: like `Optional.orElse(null) ?: {}` or `Optional.orElse(null)?.let {}`
 
-15) there is difference between `.let` and `.also` - static analyzer should check that the proper method is used. For example, if simple "print" is used - then no need for using also - should use let. https://kotlinlang.org/docs/reference/scope-functions.html - can be used as reference for describing the rule.
+15) there is difference between `.let` and `.also` - static analyzer should check that the proper method is used. For example, if simple "print" is used - then no need for using also - should use let. https://kotlinlang.org/docs/reference/scope-functions.html - can be used as reference for describing the rule. (can't be done without type resolution? if returned value is unused, can be `also`, otherwise - `let`?)
 
 16) missing rules about `===`
 
 17) missing rules about !(a == 5) - it should be replaced with a != 5
 
-18) Long lambdas should have a parameter name instead of it (https://github.com/cqfn/diKTat/issues/695)
+18) ~Long lambdas should have a parameter name instead of `it`~ [#695](https://github.com/cqfn/diKTat/issues/695)
 
 19) (not sure) Avoid using Boolean variable names with negative meaning: `isNotError`, conflicts with 7. Need to decide
 
-20)         long x = y = 5 + 5; assignment in assignment
+20)~         long x = y = 5 + 5; assignment in assignment~ (WTF, this is Java, this code doesn't compile in kotlin. `var x = 2; val y = x = 2 + 2` doesn't compile too)
 
-21) simplification of logical conditions
+21) simplification of logical conditions (general form of 17)
 
 22) nested scope functions with receiver (`run`, `with`, `apply`) and `this` resolution - kotlin lets implicitly access outer `this` if there is no name clash, but it reduces readability
  
