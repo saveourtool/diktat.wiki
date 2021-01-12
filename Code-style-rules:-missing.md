@@ -43,7 +43,7 @@ class BB(var a: String) { // parameters[3]
 
 17) missing rules about !(a == 5) - it should be replaced with a != 5
 
-18) Long lambdas should have a parameter name instead of it
+18) Long lambdas should have a parameter name instead of it (https://github.com/cqfn/diKTat/issues/695)
 
 19) (not sure) Avoid using Boolean variable names with negative meaning: `isNotError`, conflicts with 7. Need to decide
 
