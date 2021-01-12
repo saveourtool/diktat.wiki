@@ -55,4 +55,4 @@ class BB(var a: String) { // parameters[3]
  
 23) allow `return` from first quarter (preconditions) or last quarter (return values) of function
 
-24) IMPORTANT: check for assignment in if statements!
+24) IMPORTANT: check for assignment in if statements! (same as 20 - kotlin says `assignments are not expressions and only expressions are allowed in this context`?)
