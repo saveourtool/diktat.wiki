@@ -58,3 +58,7 @@ class BB(var a: String) { // parameters[3]
 24) IMPORTANT: check for assignment in if statements! (same as 20 - kotlin says `assignments are not expressions and only expressions are allowed in this context`?)
 
 ~25) Unused imports: if imports is w/o `*` we can search for imported names in code.~ [#710](https://github.com/cqfn/diKTat/issues/710)
+
+26) What's with Kotlin JS?
+
+27) What's with Kotlin Script
