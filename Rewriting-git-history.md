@@ -107,7 +107,7 @@ SUM:                           403           1570           1883          15181
 
 ```bash
 pwx5333130@LAPTOP-N7OVNE0V:~/Documents/diktat-petertrr-fresh-truncated$ cat mailmap
- <andrewkuleshov7@gmail.com> <kul92@list.ru>                                                                                                                                         
+ <andrewkuleshov7@gmail.com>                                                                                                                                        
  petertrr <peter.trifanov@mail.ru>                                                                                                                                                   
  kentr0w <qbextted0@gmail.com> Denis Kumar <deniskumar@MacBook-Pro-Denis.local>                                                                                                      
  kentr0w <qbextted0@gmail.com> kentr0w <38314854+kentr0w@users.noreply.github.com>                                                                                                   
@@ -142,7 +142,7 @@ First commit:
 
 ```
 Revision: 353fb46093c5ae4dd96c1709148496a3e6b1a44d
-Author: akuleshov7 <kul92@list.ru>
+Author: akuleshov7 
 Date: 4/20/2020 3:35:14 AM
 Message:
 DKT-13: [KTlint] support rule 1.3
