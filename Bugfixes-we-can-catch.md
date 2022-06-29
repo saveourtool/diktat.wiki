@@ -27,5 +27,7 @@ Some people occasionally use runBlocking coroutine in asynchronous code. We need
 
 3. When designing a base class, you should therefore avoid using open members in the constructors, property initializers, and init blocks.
 
+4. Detect cases when final operation is called for `Mono<Mono<?>>`, `Mono<Flux<?>>` or `Flux<Mono<?>>` -- it doesn't calculate inner publisher object.
+It requires to be able to resolve types during validation (compiler plugin)
 
 
