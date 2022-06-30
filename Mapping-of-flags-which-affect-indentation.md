@@ -1,4 +1,4 @@
-|Context| _DiKTaT_ | [_IntelliJ IDEA_](https://www.jetbrains.com/idea/), under `.idea/codeStyles/Project.xml` | `.editorconfig` | Default value (_IDEA_) | Default value (_DiKTat_) }
+|Context| _DiKTaT_ | [_IntelliJ IDEA_](https://www.jetbrains.com/idea/), under `.idea/codeStyles/Project.xml` | `.editorconfig` | Default value (_IDEA_) | Default value (_DiKTat_) |
 |:--------|:--------|:--------|:--------|:--------|:--------|
 | Continuation indent in extends/implements list | ??? | `CONTINUATION_INDENT_IN_SUPERTYPE_LISTS`    | `ij_kotlin_continuation_indent_in_supertype_lists` | `false` | ??? |
 | Continuation indent in function declaration parameters | `extendedIndentOfParameters` | `CONTINUATION_INDENT_IN_PARAMETER_LISTS`    | `ij_kotlin_continuation_indent_in_parameter_lists` | `false` | ??? |
