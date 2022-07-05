@@ -7,3 +7,5 @@ Current exceptions:
 - Supertype list:
   - 4 spaces if colon before supertype list is on new line
   - 4 spaces before each supertype; 8 if colon is on new line
+
+See also [Mapping of flags which affect indentation](https://github.com/saveourtool/diktat/wiki/Mapping-of-flags-which-affect-indentation).
