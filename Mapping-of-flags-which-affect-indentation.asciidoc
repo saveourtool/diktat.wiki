@@ -14,8 +14,8 @@
 | `extendedIndentOfParameters`
 | `CONTINUATION_INDENT_IN_PARAMETER_LISTS`
 | `ij_kotlin_continuation_indent_in_parameter_lists`
-| `false`
-| ???
+| `false`{empty}footnote:[Not applicable if `ALIGN_MULTILINE_PARAMETERS` is `true` and `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE` is `false`.]
+| `false`{empty}footnote:[Not applicable if `alignedParameters` is `true` and there's no newline after the opening parenthesis.]
 
 | Function call arguments
 | `extendedIndentOfParameters`
@@ -59,3 +59,77 @@
 | `false`
 | ???
 |===
+
+== Function declaration parameters
+
+There are actually three _IDEA_ flags which control the continuation indent in
+function declarations:
+
+ * `CONTINUATION_INDENT_IN_PARAMETER_LISTS`, `false` by default,
+ * `ALIGN_MULTILINE_PARAMETERS`, `true` by default, and
+ * `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE`, true by `default`.
+
+These flags interact as follows:
+
+ * `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE` is `true` (the default), *forced*
+   newline after the opening parenthesis:
++
+[source,kotlin]
+----
+fun functionWithArguments(
+    arg0: Int,
+    arg1: Int,
+    arg2: Int) = Unit
+----
++
+Formal parameters are indented according to the value of
+`CONTINUATION_INDENT_IN_PARAMETER_LISTS` and *aligned*; the actual value of
+`ALIGN_MULTILINE_PARAMETERS` has no effect. Equivalent _diKTat_ configuration:
++
+[source,yaml]
+----
+- name: WRONG_INDENTATION
+  configuration:
+    extendedIndentOfParameters: any (the desired value)
+    alignedParameters: any (has no effect)
+----
+ * `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE` is `false` (*no* newline after the
+   opening parenthesis), `ALIGN_MULTILINE_PARAMETERS` is `true` (the default):
++
+[source,kotlin]
+----
+fun functionWithArguments(arg0: Int,
+                          arg1: Int,
+                          arg2: Int) = Unit
+----
++
+In this case, the value of `CONTINUATION_INDENT_IN_PARAMETER_LISTS` has no
+effect at all. Equivalent _diKTat_ configuration:
++
+[source,yaml]
+----
+- name: WRONG_INDENTATION
+  configuration:
+    extendedIndentOfParameters: any (has no effect)
+    alignedParameters: true
+----
+ * `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE` is `false` (*no* newline after the
+   opening parenthesis), `ALIGN_MULTILINE_PARAMETERS` is `false`:
++
+[source,kotlin]
+----
+fun functionWithArguments(arg0: Int,
+    arg1: Int,
+    arg2: Int) = Unit
+----
++
+Formal parameters, *except* for the 1st one, are indented according to the value
+of `CONTINUATION_INDENT_IN_PARAMETER_LISTS`. Equivalent _diKTat_ configuration:
++
+[source,yaml]
+----
+- name: WRONG_INDENTATION
+  configuration:
+    extendedIndentOfParameters: any (the desired value)
+    alignedParameters: false
+----
