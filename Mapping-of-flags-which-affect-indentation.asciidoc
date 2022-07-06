@@ -38,7 +38,7 @@
 | `CONTINUATION_INDENT_FOR_CHAINED_CALLS`
 | `ij_kotlin_continuation_indent_for_chained_calls`
 | `false`
-| `false`, but see https://github.com/saveourtool/diktat/issues/1336[#1336]
+| `false`, but see link:../issues/1336[#1336]
 
 | Conditions (particularly, `if()` statements)
 | `extendedIndentAfterOperators`
