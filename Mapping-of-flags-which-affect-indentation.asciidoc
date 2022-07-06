@@ -62,11 +62,10 @@
 | `false`
 
 | Elvis (`?:`) expressions
-| ???
+| N/A
 | `CONTINUATION_INDENT_IN_ELVIS`
 | `ij_kotlin_continuation_indent_in_elvis`
-| `false`
-| ???
+2+^| `false`
 |===
 
 == Function declaration parameters
