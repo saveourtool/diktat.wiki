@@ -1,7 +1,7 @@
 = Continuation indent
 
 |===
-|Context |_DiKTat_ |https://www.jetbrains.com/idea/[_IntelliJ IDEA_]footnote:[Under `.idea/codeStyles/Project.xml`.] | `.editorconfig` | Default value (_IDEA_) | Default value (_DiKTat_)
+|Context |_diKTat_ |https://www.jetbrains.com/idea/[_IntelliJ IDEA_]footnote:[Under `.idea/codeStyles/Project.xml`.] | `.editorconfig` | Default value (_IDEA_) | Default value (_diKTat_)
 
 | Supertype (`extends`/`implements`) list
 | ???
@@ -10,19 +10,28 @@
 | `false`
 | ???
 
-| Function declaration parameters
+.2+| Function declaration parameters
 | `extendedIndentOfParameters`
 | `CONTINUATION_INDENT_IN_PARAMETER_LISTS`
 | `ij_kotlin_continuation_indent_in_parameter_lists`
 | `false`{empty}footnote:[Not applicable if `ALIGN_MULTILINE_PARAMETERS` is `true` and `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE` is `false`.]
 | `false`{empty}footnote:[Not applicable if `alignedParameters` is `true` and there's no newline after the opening parenthesis.]
 
-| Function call arguments
+| `alignedParameters`
+| `ALIGN_MULTILINE_PARAMETERS`
+| `ij_kotlin_align_multiline_parameters`
+2+^| `true`
+
+.2+| Function call arguments
 | `extendedIndentOfParameters`
 | `CONTINUATION_INDENT_IN_ARGUMENT_LISTS`
 | `ij_kotlin_continuation_indent_in_argument_lists`
-| `false`
-| ???
+2+^| `false`
+
+| N/A
+| `ALIGN_MULTILINE_PARAMETERS_IN_CALLS`
+| `ij_kotlin_align_multiline_parameters_in_calls`
+2+^| `false`
 
 | Chained function calls
 | `extendedIndentBeforeDot`
