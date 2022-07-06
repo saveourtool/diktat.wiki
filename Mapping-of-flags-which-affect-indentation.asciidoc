@@ -41,15 +41,14 @@
 | `ij_kotlin_continuation_indent_for_chained_calls`
 
 | Conditions (particularly, `if()` statements)
-| ???
+| ???, see link:../issues/1351[#1351]
 | `false`{empty}footnote:[In _IDEA_, the indent induced by the `if()`-statement per se **cancels** any indent caused by the predicate expression being wrapped.]
 | `extendedIndentAfterOperators`
 | `CONTINUATION_INDENT_IN_IF_CONDITIONS`
 | `ij_kotlin_continuation_indent_in_if_conditions`
 
 | Expression body functions
-| ???
-| `false`
+2+^| `false`
 | `extendedIndentAfterOperators`
 | `CONTINUATION_INDENT_FOR_EXPRESSION_BODIES`
 | `ij_kotlin_continuation_indent_for_expression_bodies`
