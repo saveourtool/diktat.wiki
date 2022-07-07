@@ -236,3 +236,31 @@ fun f() {
 
 -- then no compatible _diKTat_ configuration will exist (the value of
 `extendedIndentAfterOperators` will make no difference here).
+
+=== Chained function calls in conditions
+
+_IDEA_ uses the values of both `CONTINUATION_INDENT_IN_IF_CONDITIONS` and
+`CONTINUATION_INDENT_FOR_CHAINED_CALLS` to calculate the indent of chained
+calls in conditions. Both flags are *off* (the default):
+
+[source,kotlin]
+----
+fun f() {
+    if (""
+            .isBlank()) {
+        return
+    }
+}
+----
+
+Both flags are *on*:
+
+[source,kotlin]
+----
+fun f() {
+    if (""
+                    .isBlank()) {
+        return
+    }
+}
+----
