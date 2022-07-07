@@ -1,5 +1,7 @@
 = Continuation indent
+:toc:
 
+== The mapping between _IDEA_ and _diKTat_ flags
 |===
 |Context | Default value (_diKTat_) | Default value (_IDEA_) |_diKTat_ |https://www.jetbrains.com/idea/[_IntelliJ IDEA_]footnote:[Under `.idea/codeStyles/Project.xml`.] | `.editorconfig`
 
