@@ -40,10 +40,12 @@
 | `CONTINUATION_INDENT_FOR_CHAINED_CALLS`
 | `ij_kotlin_continuation_indent_for_chained_calls`
 
-| Conditions (particularly, `if()` statements)
-| ???, see link:../issues/1351[#1351]
-| `false`{empty}footnote:[In _IDEA_, the indent induced by the `if()`-statement per se **cancels** any indent caused by the predicate expression being wrapped.]
-| `extendedIndentAfterOperators`
+| Conditions (particularly, `if()` statements and
+  https://kotlinlang.org/docs/control-flow.html#while-loops[`while()` loops])
+| `false`, but see link:../issues/1351[#1351]
+| `false`{empty}footnote:[In _IDEA_, the indent induced by the `if()`-statement
+  per se **cancels** any indent caused by the predicate expression being wrapped.]
+| `extendedIndentAfterOperators` (almost)
 | `CONTINUATION_INDENT_IN_IF_CONDITIONS`
 | `ij_kotlin_continuation_indent_in_if_conditions`
 
@@ -139,3 +141,98 @@ of `CONTINUATION_INDENT_IN_PARAMETER_LISTS`. Equivalent _diKTat_ configuration:
     extendedIndentOfParameters: any (the desired value)
     alignedParameters: false
 ----
+
+== Conditions
+
+Depending on the value of `CONTINUATION_INDENT_IN_IF_CONDITIONS` flag, _IDEA_
+may format long multi-line predicates either like this (continuation indent is
+*on*):
+
+[source,kotlin]
+----
+fun f() {
+    if (true ||
+            false ||
+            true) {
+        // block body
+    }
+
+    if (1 +
+            2 +
+            3 +
+            4 == 10) {
+        // block body
+    }
+
+    while (true ||
+            false ||
+            true) {
+        // block body
+    }
+
+    do {
+        // block body
+    } while (true ||
+            false ||
+            true)
+}
+----
+
+or like this (continuation indent is *off*, _Kotlin Style Guide_-recommended
+setting):
+
+[source,kotlin]
+----
+fun f() {
+    if (true ||
+        false ||
+        true) {
+        // block body
+    }
+
+    if (1 +
+        2 +
+        3 +
+        4 == 10) {
+        // block body
+    }
+
+    while (true ||
+        false ||
+        true) {
+        // block body
+    }
+
+    do {
+        // block body
+    } while (true ||
+        false ||
+        true)
+}
+----
+
+The above implies the below is a correctly formatted code fragment, too
+(continuation indent is *off*):
+
+[source,kotlin]
+----
+fun f() {
+    if (
+        true)
+        return
+}
+----
+
+If we set `CONTINUATION_INDENT_IN_IF_CONDITIONS` *on*:
+
+[source,kotlin]
+----
+fun f() {
+    if (
+            true)
+        return
+}
+----
+
+-- then no compatible _diKTat_ configuration will exist (the value of
+`extendedIndentAfterOperators` will make no difference here).
