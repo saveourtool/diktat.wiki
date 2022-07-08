@@ -154,7 +154,7 @@ of `CONTINUATION_INDENT_IN_PARAMETER_LISTS`. Equivalent _diKTat_ configuration:
 
 When within a predicate of an `if`- or a `while`-statement, _IDEA_ ignores the
 default (non-configurable) continuation indent (8 spaces) which is normally used
-for xref:#_expressions[expressions], and instead takes into account the value of
+for xref:#expressions[expressions], and instead takes into account the value of
 `CONTINUATION_INDENT_IN_IF_CONDITIONS`.
 
 Depending on the value of `CONTINUATION_INDENT_IN_IF_CONDITIONS` flag, _IDEA_
@@ -278,6 +278,7 @@ fun f() {
 }
 ----
 
+[#expressions]
 == Expressions
 
 _IDEA_ always uses the continuation indent for multi-line expressions, and this
