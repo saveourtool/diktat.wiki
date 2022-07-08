@@ -59,7 +59,9 @@
 | `CONTINUATION_INDENT_FOR_EXPRESSION_BODIES`
 | `ij_kotlin_continuation_indent_for_expression_bodies`
 
-| Expressions (such as `1 + 2` or `true && false`)
+| Expressions
+  (such as `1 + 2` or `true && false`,
+  except for the predicates of `if`- and `while`-statements)
 | `false`
 | `true`
 | `extendedIndentAfterOperators`
@@ -147,6 +149,13 @@ of `CONTINUATION_INDENT_IN_PARAMETER_LISTS`. Equivalent _diKTat_ configuration:
 ----
 
 == Conditions
+
+=== Expressions in conditions
+
+When within a predicate of an `if`- or a `while`-statement, _IDEA_ ignores the
+default (non-configurable) continuation indent (8 spaces) which is normally used
+for xref:#_expressions[expressions], and instead takes into account the value of
+`CONTINUATION_INDENT_IN_IF_CONDITIONS`.
 
 Depending on the value of `CONTINUATION_INDENT_IN_IF_CONDITIONS` flag, _IDEA_
 may format long multi-line predicates either like this (continuation indent is
@@ -272,7 +281,8 @@ fun f() {
 == Expressions
 
 _IDEA_ always uses the continuation indent for multi-line expressions, and this
-can't be configured:
+can't be configured (unless the user changes the value of
+`CONTINUATION_INDENT_SIZE` or `ij_continuation_indent_size`):
 
 [source,kotlin]
 ----
