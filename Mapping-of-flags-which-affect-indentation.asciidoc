@@ -295,3 +295,48 @@ can't be configured:
         2 to
         3)
 ----
+
+=== More examples
+
+The argument of a https://kotlinlang.org/docs/control-flow.html#when-expression[`when`-expression]:
+
+[source,kotlin]
+----
+when (true ||
+        false) {
+    true -> Unit
+    else -> Unit
+}
+----
+
+The branch condition of a `when`-expression:
+
+[source,kotlin]
+----
+when ("".isEmpty()) {
+    (true ||
+            false) -> Unit
+    else -> Unit
+}
+----
+
+Infix function calls in a `for`-loop:
+
+[source,kotlin]
+----
+for (i in 6 downTo
+        0 step
+        2) {
+    return
+}
+----
+
+Operator function calls in a `for`-loop:
+
+[source,kotlin]
+----
+for (i in 1..
+        42) {
+    return
+}
+----
