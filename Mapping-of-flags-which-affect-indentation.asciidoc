@@ -79,7 +79,7 @@ function declarations:
 
  * `CONTINUATION_INDENT_IN_PARAMETER_LISTS`, `false` by default,
  * `ALIGN_MULTILINE_PARAMETERS`, `true` by default, and
- * `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE`, true by `default`.
+ * `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE`, `true` by default.
 
 These flags interact as follows:
 
