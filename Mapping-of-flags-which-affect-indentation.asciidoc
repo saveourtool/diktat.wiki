@@ -14,7 +14,9 @@
 
 .2+.^| Function declaration parameters
 | `false`{empty}footnote:[Not applicable if `alignedParameters` is `true` and there's no newline after the opening parenthesis.]
-| `false`{empty}footnote:[Not applicable if `ALIGN_MULTILINE_PARAMETERS` is `true` and `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE` is `false`.]
+| `false`{empty}footnote:[Not applicable if `ALIGN_MULTILINE_PARAMETERS` is
+  `true` and `METHOD_PARAMETERS_LPAREN_ON_NEXT_LINE` is `false` at the same
+  time.]
 | `extendedIndentOfParameters`
 | `CONTINUATION_INDENT_IN_PARAMETER_LISTS`
 | `ij_kotlin_continuation_indent_in_parameter_lists`
@@ -265,4 +267,31 @@ fun f() {
         return
     }
 }
+----
+
+== Expressions
+
+_IDEA_ always uses the continuation indent for multi-line expressions, and this
+can't be configured:
+
+[source,kotlin]
+----
+(true ||
+        false ||
+        true ||
+        false ||
+        (true ||
+                false) ||
+        "".isEmpty())
+
+
+
+(1 +
+        2 +
+        3 +
+        4)
+
+(1 to
+        2 to
+        3)
 ----
