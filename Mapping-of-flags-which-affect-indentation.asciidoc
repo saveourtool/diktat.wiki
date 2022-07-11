@@ -351,3 +351,13 @@ for (i in 1..
     return
 }
 ----
+
+Function call arguments:
+
+[source,kotlin]
+----
+fun f(): Int {
+    return g(1 +
+            2)
+}
+----
