@@ -38,8 +38,7 @@
 | `ij_kotlin_align_multiline_parameters_in_calls`
 
 | Chained function calls
-| `false`, but see link:../issues/1336[#1336]
-| `false`
+2+^| `false`
 | `extendedIndentBeforeDot`
 | `CONTINUATION_INDENT_FOR_CHAINED_CALLS`
 | `ij_kotlin_continuation_indent_for_chained_calls`
