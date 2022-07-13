@@ -45,7 +45,7 @@
 
 | Conditions (particularly, `if()` statements and
   https://kotlinlang.org/docs/control-flow.html#while-loops[`while()` loops])
-| `false`, but see link:../issues/1351[#1351]
+| `true`, but see link:../issues/1351[#1351]
 | `false`{empty}footnote:[In _IDEA_, the indent induced by the `if()`-statement
   per se **cancels** any indent caused by the predicate expression being wrapped.]
 | `extendedIndentAfterOperators` (almost)
@@ -54,15 +54,14 @@
 
 | Expression body functions
 2+^| `false`
-| `extendedIndentAfterOperators`
+| `extendedIndentForExpressionBodies`
 | `CONTINUATION_INDENT_FOR_EXPRESSION_BODIES`
 | `ij_kotlin_continuation_indent_for_expression_bodies`
 
 | Expressions
   (such as `1 + 2` or `true && false`,
   except for the predicates of `if`- and `while`-statements)
-| `false`
-| `true`
+2+^| `true`
 | `extendedIndentAfterOperators`
 2+^| N/Afootnote:non-configurable-idea[Not configurable in _IDEA_.]
 
