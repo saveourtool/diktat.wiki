@@ -359,3 +359,18 @@ fun f(): Int {
             2)
 }
 ----
+
+Expressions wrapped immediately after the opening parenthesis. Note the
+continuation indent, even though `CONTINUATION_INDENT_FOR_EXPRESSION_BODIES` may
+be `false`:
+
+[source,kotlin]
+----
+val v1 = (
+        true)
+
+val v2 = (
+        1 + 2)
+----
+
+The above style is not yet supported by _diKTat_, see link:../issues/1448[#1448].
