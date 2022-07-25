@@ -372,5 +372,3 @@ val v1 = (
 val v2 = (
         1 + 2)
 ----
-
-The above style is not yet supported by _diKTat_, see link:../issues/1448[#1448].
