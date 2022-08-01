@@ -58,7 +58,7 @@
 | `CONTINUATION_INDENT_FOR_EXPRESSION_BODIES`
 | `ij_kotlin_continuation_indent_for_expression_bodies`
 
-| Expressions
+| xref:#expressions[Expressions]
   (such as `1 + 2` or `true && false`,
   except for the predicates of `if`- and `while`-statements)
 2+^| `true`
@@ -303,6 +303,57 @@ can't be configured (unless the user changes the value of
 (1 to
         2 to
         3)
+----
+
+=== `in` and `!in` operators
+
+[source,kotlin]
+----
+val a: Boolean = (42
+        in 1..100)
+
+val b: Boolean = (42
+        !in 1..100)
+----
+
+=== `is` and `!is` operators
+
+[source,kotlin]
+----
+        val a: Boolean = (""
+                is String)
+
+        val b: Boolean = (""
+                !is String)
+----
+
+=== Cast operators (`as` and `as?`)
+
+[source,kotlin]
+----
+val a = 42 as
+        Integer
+
+val b = 42
+        as Integer
+
+val c = 42 as?
+        Integer
+
+val d = 42
+        as? Integer
+
+val e = "" as
+        String
+
+val f = ""
+        as String
+
+val g = "" as?
+        String
+
+val h = ""
+        as? String
 ----
 
 === More examples
