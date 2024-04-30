@@ -75,26 +75,7 @@ See https://docs.gradle.org/6.9/userguide/command_line_interface.html#sec:comman
 
 >>>>>>> как починить:    val isKotlinNativeEnabled: Boolean = getBoolean("kotlin.native.enabled")
 
-Add kotlin.build.isObsoleteJdkOverrideEnabled=true to the local.properties file, so build will only use JDK 1.8+.
-
-
-
-
-[Native, All platforms] Fix of the incorrect parsing of long strings to Float and Double
-
-### What's done: 
-- Fixed incorrect logic of String.toFloat() and String.toDouble().
-  Long string without any digits were treated as Float or Double:
-  "this string does not look as float isn't it?".toFloat() == "Infinity".
-  
-- Fixed incorrect parsing of floating point constants "NaN" and "Infinity":
-  String values like "NaNPICEZy" or "InfinityN" were treated as valid numbers. 
-  
-- Merged parsing logic for Double and Float:
-  Removed the code duplication, unified methods, made the code more Kotlin-like, not C++-like.
-
-- Updated tests:
-  Removed useless tests that checked nothing, updated tests with regression scenarios.
+Add kotlin.build.isObsoleteJdkOverrideEnabled=true to the local.properties file, so build will only use JDK 1.8+
 
 
 @Test
